@@ -57,5 +57,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=None,  # 可以添加图标: icon='assets/icon.ico'
+    icon='assets/icon.ico',
 )
